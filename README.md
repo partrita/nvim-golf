@@ -1,5 +1,9 @@
 # Neovim golf
 
+[![Deploy](https://github.com/partrita/nvim-golf/actions/workflows/deploy.yml/badge.svg)](https://github.com/partrita/nvim-golf/actions/workflows/deploy.yml)
+[![License](https://img.shields.io/github/license/partrita/nvim-golf.svg)](https://github.com/partrita/nvim-golf/blob/main/LICENSE)
+[![Live demo](https://img.shields.io/badge/live%20demo-visit-2ea44f)](https://partrita.github.io/nvim-golf/)
+
 Neovim은 텍스트 편집에 _매우_ 강력한 에디터입니다. 이 웹사이트는 Neovim을 활용하여 코드 스니펫을 어떻게 리팩토링했는지 보여주는 예제들을 모아둔 곳입니다.
 
 ## 키 표기법 안내 (Key Legend)
